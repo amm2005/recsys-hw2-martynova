@@ -1,0 +1,41 @@
+# Data
+data/
+*.tar.gz
+*.gz
+*.zip
+*.parquet
+*.feather
+*.csv
+*.json
+
+# Models & weights
+models/**/*.pkl
+models/**/*.joblib
+models/**/*.cbm
+models/**/*.pt
+models/**/*.bin
+models/**/*.h5
+*.pkl
+*.joblib
+*.cbm
+*.pt
+*.bin
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Artifacts & caches
+artifacts/
+cache/
+outputs/
+.DS_Store
+.idea/
+.vscode/
