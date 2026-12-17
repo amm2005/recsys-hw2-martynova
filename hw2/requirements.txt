@@ -3,9 +3,9 @@ numpy
 pandas
 scipy
 scikit-learn
+sentence-transformers
 implicit
 lightgbm
-catboost
 matplotlib
 seaborn
 tqdm
